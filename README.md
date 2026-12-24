@@ -22,7 +22,6 @@ PS3 「슈퍼로봇대전 OG 문 드웰러즈」 한글판에 **얄다바오트*
 
 | 원본 | 값 |
 |---|---|
-| 파일 이름 | Super Robot Taisen OG - The Moon Dwellers (KR).iso |
 | 게임 번호 | BLJS10335 |
 | 크기 | 11,797,790,720 바이트 |
 | SHA-256 | `3ca72dc57488d17ccaca71d2d13b405ee31383adc7b556f41f93b59749cc5ada` |
